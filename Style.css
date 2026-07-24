@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+    background-color: teal;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    align-content: center;
+    min-height: 100vhi;
+    margin: 0;
+    a:link {
+        color: white
+    }
+    img{
+        width: 300px;
+    }
+    
+}
+div {
+    
+}
